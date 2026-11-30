@@ -13,6 +13,8 @@ Personal [Scoop](https://scoop.sh/) Bucket for managing Windows applications.
 | [Stashit](https://github.com/kobaltgit/StashIt) | GUI | See Manifest |
 | [Magpie](https://github.com/newdee/magpie) | GUI | See Manifest |
 | [TubaWinUi3](https://github.com/luolangaga/tubatools) | GUI | See Manifest |
+| [CraftLauncher](https://github.com/EricVogt93/artcraft-launcher) | GUI | See Manifest |
+| [PdfCraft](https://github.com/storytold/pdfcraft) | GUI | extras |
 
 ## 1. Create a Bucket
 
@@ -45,7 +47,8 @@ scoop-bucket/
 │   ├── windinput.json
 │   ├── stashit.json
 │   ├── magpie.json
-│   └── tubatools.json
+│   ├── tubatools.json
+│   └── craftlauncher.json
 ├── .github/workflows/
 ├── bin/
 │   └── auto-pr.ps1
@@ -175,6 +178,8 @@ scoop install myapps/windinput
 scoop install myapps/stashit
 scoop install myapps/magpie
 scoop install myapps/tubatools
+scoop install myapps/craftlauncher
+scoop install extras/pdfcraft
 ```
 
 <details>
