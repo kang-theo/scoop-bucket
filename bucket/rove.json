@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.7",
     "description": "A lightweight Windows file manager built with Rust and Slint",
     "homepage": "https://github.com/cap153/rove",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cap153/rove/releases/download/v0.1.4/rove.exe",
-            "hash": "4f4c6a28fb86efc754414b7db71571e0d2a68e4625063d4791af151cbe084028"
+            "url": "https://github.com/cap153/rove/releases/download/v0.1.7/rove.exe",
+            "hash": "2a7e147e0e3abf1aa6ebfe284e07169773ef4931d284accdbb67b4e43b54f819"
         }
     },
     "bin": "rove.exe",

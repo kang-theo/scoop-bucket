@@ -1,12 +1,12 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.3",
     "description": "A WinUI 3 hardware diagnostics and system maintenance toolbox.",
     "homepage": "https://github.com/luolangaga/tubatools",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.1/TubaWinUi3_Portable_1.9.1_x64.zip",
-            "hash": "8bccec71536decc7725a40580c3c813750e2a3ac27a5feffdda31f5ca0b558b7"
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Portable_1.9.3_x64.zip",
+            "hash": "c8bf018ce762c17043086e24ac08ffbd0f1454e9d68842e773a74c7436604246"
         }
     },
     "bin": [
