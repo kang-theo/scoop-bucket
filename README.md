@@ -14,6 +14,7 @@ Personal [Scoop](https://scoop.sh/) Bucket for managing Windows applications.
 | [Magpie](https://github.com/newdee/magpie) | GUI | See Manifest |
 | [TubaWinUi3](https://github.com/luolangaga/tubatools) | GUI | See Manifest |
 | [CraftLauncher](https://github.com/EricVogt93/artcraft-launcher) | GUI | See Manifest |
+| [CrossDesk](https://github.com/kunkundi/crossdesk) | GUI | See Manifest |
 
 ## 1. Create a Bucket
 
@@ -47,7 +48,8 @@ scoop-bucket/
 │   ├── stashit.json
 │   ├── magpie.json
 │   ├── tubatools.json
-│   └── craftlauncher.json
+│   ├── craftlauncher.json
+│   └── crossdesk.json
 ├── .github/workflows/
 ├── bin/
 │   └── auto-pr.ps1
@@ -178,6 +180,7 @@ scoop install myapps/stashit
 scoop install myapps/magpie
 scoop install myapps/tubatools
 scoop install myapps/craftlauncher
+scoop install myapps/crossdesk
 ```
 
 <details>
@@ -215,6 +218,7 @@ $checkver = "$HOME\scoop\apps\scoop\current\bin\checkver.ps1"
 & $checkver -App stashit -Dir .\bucket -Update
 & $checkver -App magpie -Dir .\bucket -Update
 & $checkver -App tubatools -Dir .\bucket -Update
+& $checkver -App crossdesk -Dir .\bucket -Update
 ```
 
 Review and publish:
