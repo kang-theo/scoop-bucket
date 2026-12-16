@@ -1,12 +1,12 @@
 {
-    "version": "0.6.15",
+    "version": "0.6.16",
     "description": "Spotlight-style local launcher: search GitHub stars, files, images, bookmarks, history, clipboard, and apps.",
     "homepage": "https://github.com/newdee/magpie",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/newdee/magpie/releases/download/v0.6.15/magpie_0.6.15_x64-setup.exe#/dl.7z",
-            "hash": "709ee9fccdd1b4fd29b6b3eb63d65b45646d9971f42002efdf24a7d046fdf5a6"
+            "url": "https://github.com/newdee/magpie/releases/download/v0.6.16/magpie_0.6.16_x64-setup.exe#/dl.7z",
+            "hash": "55d89d125379c51d61d5e10ad09d82e544614c280115d056d7f06dfdee35a901"
         }
     },
     "pre_install": [
