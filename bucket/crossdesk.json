@@ -1,12 +1,12 @@
 {
-    "version": "1.7.13-2-20261219",
+    "version": "1.7.13-3-20261220",
     "description": "Cross-platform remote desktop software",
     "homepage": "https://github.com/kunkundi/crossdesk",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-2-20261219/crossdesk-win-x64-portable-v1.7.13-2-20261219.zip",
-            "hash": "c52dd3c1df5590f264ccc72be6699105192b395e51f2a1090d84115b9dd561aa"
+            "url": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-3-20261220/crossdesk-win-x64-portable-v1.7.13-3-20261220.zip",
+            "hash": "97bb599e900b5657232c22e119bbf15d0a74ce188eba5b18a85fa4f15440e87b"
         }
     },
     "pre_install": [
