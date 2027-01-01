@@ -1,15 +1,15 @@
 {
-    "version": "0.136.0",
+    "version": "0.137.0",
     "description": "WindInput - A customizable Chinese input method for Windows",
     "homepage": "https://windinput.com/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huanfeng/WindInput/releases/download/v0.136.0/WindInput-Portable-0.136.0.zip",
-            "hash": "d86307e114875efc04894bb3686808cace48da845a7c5a97a663f149770bc03a"
+            "url": "https://github.com/huanfeng/WindInput/releases/download/v0.137.0/WindInput-Portable-0.137.0.zip",
+            "hash": "e59376b2720f07d0e92a54d5e75e536ab1968a24a06cdff691810f055445daa6"
         }
     },
-    "extract_dir": "WindInput-0.136.0",
+    "extract_dir": "WindInput-0.137.0",
     "bin": [
         [
             "wind_portable.exe",
